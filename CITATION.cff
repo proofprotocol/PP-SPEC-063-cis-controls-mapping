@@ -7,7 +7,6 @@ authors:
     given-names: "Craig"
 version: "0.1"
 date-released: "2026-10-08"
-license-url: "https://github.com/proofprotocol/PP-SPEC-063-cis-controls-mapping/blob/main/LICENSE.md"
 repository-code: "https://github.com/proofprotocol/PP-SPEC-063-cis-controls-mapping"
 abstract: "An independently authored Proof Protocol mapping connecting CIS Critical Security Controls Version 8.1 Control and Safeguard numbers to independently generated evidence, efficacy measurements, and proof artifacts, without reproducing CIS content and keeping non-empirical Safeguards distinct from efficacy results."
 keywords:
@@ -22,3 +21,5 @@ keywords:
   - "evidence"
   - "efficacy"
   - "proof"
+license: Apache-2.0
+license-url: "LICENSE.md"

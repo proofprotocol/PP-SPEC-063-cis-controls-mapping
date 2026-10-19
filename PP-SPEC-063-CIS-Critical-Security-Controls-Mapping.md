@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 |
+| License | Apache License 2.0 |
 | Maps to | CIS Critical Security Controls® (CIS Controls®) Version 8.1, Center for Internet Security, Inc. |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -114,9 +114,9 @@ The CIS Critical Security Controls® are external work owned by the Center for I
 
 CIS publishes the CIS Controls under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License (CC BY-NC-ND 4.0)**, with additional CIS clarifications: redistribution is permitted for non-commercial purposes only with credit to CIS and a link to the license; modified materials may not be distributed; users referring to the CIS Controls are required to refer to http://www.cisecurity.org/controls/; and commercial use of the CIS Controls is subject to the prior approval of CIS.
 
-This Proof Protocol mapping is independently authored and Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
-Contributors MUST NOT copy Safeguard titles, Safeguard descriptions, Control descriptions, tables, glossary entries, or any other CIS Controls content into this repository. Doing so would redistribute CC BY-NC-ND material inside a CC BY 4.0 work that permits commercial use and adaptation, which the CIS terms do not allow. Reference Control and Safeguard numbers and independently authored descriptions only.
+Contributors MUST NOT copy Safeguard titles, Safeguard descriptions, Control descriptions, tables, glossary entries, or any other CIS Controls content into this repository. Doing so would redistribute CC BY-NC-ND material inside an Apache License 2.0 work that permits commercial use and adaptation, which the CIS terms do not allow. Reference Control and Safeguard numbers and independently authored descriptions only.
 
 Implementers who use this mapping together with CIS Controls content in a commercial product or service SHOULD determine whether CIS prior approval is required for that use.
 
@@ -124,13 +124,13 @@ Implementers who use this mapping together with CIS Controls content in a commer
 
 CIS requires credit to CIS, a link to the license, and a reference to http://www.cisecurity.org/controls/ when referring to the CIS Controls. The CIS license notice reads (quoted verbatim from CIS Critical Security Controls® Version 8.1, section "Creative Commons License"; CIS Controls download: https://www.cisecurity.org/controls/v8-1):
 
-> This work Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+> This work Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Attribution as provided in this specification:
 
 > CIS Critical Security Controls® (CIS Controls®) Version 8.1, Center for Internet Security, Inc. (CIS®). Licensed under CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode). For the most up-to-date guidance, refer to http://www.cisecurity.org/controls/. CIS®, CIS Critical Security Controls®, and CIS Controls® are marks of the Center for Internet Security, Inc.
 
-**What this specification reproduces:** the framework name, version, Control and Safeguard numbers and numbering format, Implementation Group designations (IG1, IG2, IG3), and the names of the security function attribute values as structural terms, together with short independently authored factual statements. **What it does not reproduce:** Control titles or descriptions, Safeguard titles or descriptions, tables, mappings, or any other CIS Controls content. Because no CIS content is copied, redistributed, remixed, or adapted, the NoDerivatives and NonCommercial conditions of CC BY-NC-ND 4.0 are not triggered by this repository, and the CC BY 4.0 license of this repository does not extend to any CIS material.
+**What this specification reproduces:** the framework name, version, Control and Safeguard numbers and numbering format, Implementation Group designations (IG1, IG2, IG3), and the names of the security function attribute values as structural terms, together with short independently authored factual statements. **What it does not reproduce:** Control titles or descriptions, Safeguard titles or descriptions, tables, mappings, or any other CIS Controls content. Because no CIS content is copied, redistributed, remixed, or adapted, the NoDerivatives and NonCommercial conditions of CC BY-NC-ND 4.0 are not triggered by this repository, and the Apache License 2.0 license of this repository does not extend to any CIS material.
 
 ## 11. Versioning
 
@@ -138,4 +138,4 @@ This mapping is versioned independently of CIS Controls. Material upstream chang
 
 ---
 
-*Proof Protocol · proofprotocol.io · CC BY 4.0*
+*Proof Protocol · proofprotocol.io · Apache License 2.0*
