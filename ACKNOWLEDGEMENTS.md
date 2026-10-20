@@ -1,7 +1,7 @@
 # Acknowledgements
 
 Work: PP-SPEC-063: Proof of Efficacy Mapping to CIS Critical Security Controls®
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 [ACKNOWLEDGED]
 None
