@@ -2,7 +2,7 @@
 
 **Status:** DRAFT v0.1
 **Author:** Craig Thomas Ellrod
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-063-CIS-Critical-Security-Controls-Mapping.md`](./PP-SPEC-063-CIS-Critical-Security-Controls-Mapping.md)
 
@@ -30,4 +30,4 @@ External frameworks identify what may be tested. Proof Protocol independently es
 
 This Proof Protocol mapping is independently authored. CIS®, CIS Critical Security Controls®, CIS Controls®, associated names, identifiers, marks, and upstream materials remain the property of the Center for Internet Security, Inc. Mapping establishes interoperability, not dependency, endorsement, certification, or transfer of ownership. No affiliation, endorsement, certification, or sponsorship by the Center for Internet Security, Inc. is implied.
 
-The CIS Controls Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+The CIS Controls Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
