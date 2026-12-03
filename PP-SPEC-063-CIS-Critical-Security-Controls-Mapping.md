@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | CIS Critical Security Controls® (CIS Controls®) Version 8.1, Center for Internet Security, Inc. |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -94,7 +94,7 @@ External frameworks can identify **what to test or examine**. Proof Protocol ind
 
 No external framework is required for Proof Protocol to operate. An implementation MAY use CIS Controls, another recognized framework, a proprietary threat model, several frameworks simultaneously, or no external framework when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A framework mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -114,7 +114,7 @@ The CIS Critical Security Controls® are external work owned by the Center for I
 
 CIS publishes the CIS Controls under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License (CC BY-NC-ND 4.0)**, with additional CIS clarifications: redistribution is permitted for non-commercial purposes only with credit to CIS and a link to the license; modified materials may not be distributed; users referring to the CIS Controls are required to refer to http://www.cisecurity.org/controls/; and commercial use of the CIS Controls is subject to the prior approval of CIS.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Contributors MUST NOT copy Safeguard titles, Safeguard descriptions, Control descriptions, tables, glossary entries, or any other CIS Controls content into this repository. Doing so would redistribute CC BY-NC-ND material inside an Apache License 2.0 work that permits commercial use and adaptation, which the CIS terms do not allow. Reference Control and Safeguard numbers and independently authored descriptions only.
 
@@ -124,7 +124,7 @@ Implementers who use this mapping together with CIS Controls content in a commer
 
 CIS requires credit to CIS, a link to the license, and a reference to http://www.cisecurity.org/controls/ when referring to the CIS Controls. The CIS license notice reads (quoted verbatim from CIS Critical Security Controls® Version 8.1, section "Creative Commons License"; CIS Controls download: https://www.cisecurity.org/controls/v8-1):
 
-> This work Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+> This work Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Attribution as provided in this specification:
 
@@ -138,4 +138,4 @@ This mapping is versioned independently of CIS Controls. Material upstream chang
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
